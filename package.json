@@ -1,0 +1,15 @@
+{
+  "name": "code-refactoring-optimization",
+  "version": "1.0.0",
+  "description": "Code Refactoring, Async/Await Modernization & Performance Optimization",
+  "main": "src/controllers/optimizedController.js",
+  "scripts": {
+    "test": "jest",
+    "benchmark": "node scripts/benchmark.js",
+    "lint": "eslint src tests scripts"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0",
+    "jest": "^29.7.0"
+  }
+}
